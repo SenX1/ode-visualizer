@@ -1,8 +1,3 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
- */
-
 import { useState } from 'react';
 import { Katex } from './Katex';
 import { BookOpen, Compass, ChevronDown, ChevronUp, Layers, HelpCircle, TrendingUp } from 'lucide-react';

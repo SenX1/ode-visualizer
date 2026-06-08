@@ -1,8 +1,3 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
- */
-
 import { useState, useEffect, useRef, MouseEvent } from 'react';
 import { 
   Play, Plus, Trash2, Sliders, ChevronDown, 
